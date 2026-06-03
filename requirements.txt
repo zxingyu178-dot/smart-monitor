@@ -1,0 +1,10 @@
+# Smart Monitor PC 端依赖
+
+# 串口通信
+pyserial>=3.5
+
+# 系统监控
+psutil>=5.9.0
+
+# GPU 监控（可选，Windows 需要管理员权限）
+GPUtil>=1.4.0
